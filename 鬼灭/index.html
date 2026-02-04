@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>鬼灭之刃</title>
+  <meta name="viewport" content="width=device-width,initial scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css" integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+</head>
+<body>
+	<section class="header">
+		<nav>
+			<a href="index.html"><img src="images/logo1.png" alt="Demon Slayer" width="100px" height="100px"></a>
+			<div class="nav-links" id="navLinks">
+				<i class="fa fa-times" onclick="hideMenu()"></i>
+				<ul>
+					<li><a href="">Home</a></li>
+					<li><a href="">About</a></li>
+					<li><a href="">Character</a></li>
+					<li><a href="">Plot</a></li>
+					<li><a href="">Contact</a></li>
+				</ul>
+			</div>
+			<i class="fa fa-bars" onclick="showMenu()"></i>
+		</nav>
+		<div class="intro">
+			<h1>World's Most Famous Anime</h1>
+			<p>Kimetsu no Yaiba is a popular Japanese manga and anime series by Koyoharu Gotouge, set in Taishō-era Japan
+. It follows Tanjiro Kamado, who becomes a demon slayer to save his sister, Nezuko, after their family is slaughtered and she is turned into a demon.</p>
+			<a href="" class="btn">Visit us to know more</a>
+		</div>
+	</section>
+	
+	<section class="plot">
+		<h1>Demon Slayer Plot</h1>
+		<p>Lorem asygfa shdbyr, auhefa lokrem ahrri</p>
+		
+		<div class="row">
+			<div class="plot-col">
+				<h3>Linear Plot</h3>
+				<p>A straightforward cause-and-effect storyline. The goal is clear, events move in a straight line, and conflicts are resolved quickly.<br>
+                Example: Tanjiro receives a mission, encounters a demon, fights, and wins.</p>
+			</div>
+			<div class="plot-col">
+				<h3>Emotion-Driven Plot</h3>
+				<p>The story adds emotional depth to the events. Actions are not only about winning, but also about understanding feelings, loss, and motivation.<br>
+                Example: Tanjiro defeats demons while witnessing their tragic pasts.</p>
+			</div>
+			<div class="plot-col">
+				<h3>Thematic / Layered Plot</h3>
+				<p>The narrative operates on multiple layers. Beyond the surface story, it explores themes such as humanity, morality, and choice.<br>
+                Example: The conflict between humans and demons reflects questions about identity, suffering, and free will.</p>
+			</div>
+		</div>
+	</section>
+	
+	<script>
+		
+		var navLinks = document.getElementById("navLinks");
+		
+		function showMenu(){
+			navLinks.style.right = "0";
+		}
+		function hideMenu(){
+			navLinks.style.right = "-200px";
+		}
+	</script>
+
+</body>
+</html>
